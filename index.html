@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduBoard Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <nav class="sidebar">
+      <h2>EduBoard</h2>
+      <ul>
+        <li><a href="#"><i class="fas fa-home"></i> Dashboard</a></li>
+        <li><a href="#"><i class="fas fa-book"></i> Subjects</a></li>
+        <li><a href="#"><i class="fas fa-calendar-check"></i> Attendance</a></li>
+        <li><a href="#"><i class="fas fa-user"></i> Profile</a></li>
+        <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <header class="topbar">
+        <div class="profile">
+          <img src="Avatar.jpg" class="avatar" alt="Avatar" />
+          <span>Sneha Reddy</span>
+        </div>
+        <i class="fas fa-bell"></i>
+      </header>
+
+      <section class="overview">
+        <article class="card"> GPA: <strong>7.0</strong></article>
+        <article class="card">Attendance: <strong>92%</strong></article>
+        <article class="card">Assignments Due: <strong>3</strong></article>
+        <article class="card">Total Credits: <strong>74</strong></article>
+      </section>
+
+      <section class="progress-table">
+        <h2>Subject Progress</h2>
+        <table>
+            <div>
+              <th>Subjects</th>
+              <th>Completion</th>
+            </div>
+          
+          <div>
+            <tr>
+              <td>Python</td>
+                <td>
+                  <div class="progress-bar">
+                    <div style="width: 80%">
+                    </div>
+                  </div>
+                </td>
+              </tr>
+            <tr>
+              <td>SQL</td>
+              <td>
+                <div class="progress-bar">
+                  <div style="width: 65%">
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>Javascript</td>
+              <td>
+                <div class="progress-bar">
+                  <div style="width: 90%">
+                  </div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>React Js</td>
+              <td>
+                <div class="progress-bar">
+                  <div style="width: 75%">
+                  </div>
+                </div>
+              </td>
+            </tr>
+          </div>
+        </table>
+      </section>
+
+      <section class="deadlines">
+        <h2>Upcoming Deadlines</h2>
+        <ul>
+          <li><span class="badge">Aug 18</span> Javascript 3</li>
+          <li><span class="badge">Aug 24</span> Python</li>
+          <li><span class="badge">Sep 3</span> React Js</li>
+        </ul>
+      </section>
+
+      <section class="profile-card">
+        <h2>Student Profile</h2>
+        <div class="card">
+          <p><strong>Name:</strong> Sneha Reddy</p>
+          <p><strong>Roll No:</strong> 19181015J0</p>
+          <p><strong>Email:</strong> snehathurpu@gmail.com</p>
+          <p><strong>College:</strong> Malla Reddy Institute of Technology and Science</p>
+          <p><strong>Department:</strong> Computer Science and Engineering</p>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
